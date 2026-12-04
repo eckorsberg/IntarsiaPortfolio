@@ -1,5 +1,14 @@
 [
   {
+    "file": "pages/squirrelfeeder.html",
+    "title": "Squirrel Feeder",
+    "thumbnail": "images/squirrelfeeder-thumb.jpg",
+    "pattern_designer": "Ed Korsberg",
+    "category": "Whimsical",
+    "status": "Available",
+    "featured": true
+  },
+  {
     "file": "pages/acepickleball.html",
     "title": "Pickleball doubles",
     "thumbnail": "images/acepickleball-thumb.jpg",
