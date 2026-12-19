@@ -1,5 +1,14 @@
 [
   {
+    "file": "pages/honeypiewine.html",
+    "title": "Honey Pie Wine",
+    "thumbnail": "images/honeypiewine-thumb.jpg",
+    "pattern_designer": "Ed Korsberg",
+    "category": "Whimsical",
+    "status": "Available",
+    "featured": true
+  },
+  {
     "file": "pages/acepickleball.html",
     "title": "Pickleball doubles",
     "thumbnail": "images/acepickleball-thumb.jpg",
@@ -680,7 +689,7 @@
     "category": "Whimsical",
     "status": "Available",
     "featured": true
-  },  
+  },
   {
     "file": "pages/airedale.html",
     "title": "Airedale",
