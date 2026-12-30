@@ -1,5 +1,14 @@
 [
   {
+    "file": "pages/armadilloescape.html",
+    "title": "Armadillo Escape",
+    "thumbnail": "images/armadilloescape-thumb.jpg",
+    "pattern_designer": "Ed Korsberg",
+    "category": "Whimsical",
+    "status": "Available",
+    "featured": true
+  },
+  {
     "file": "pages/honeypiewine.html",
     "title": "Honey Pie Wine",
     "thumbnail": "images/honeypiewine-thumb.jpg",
